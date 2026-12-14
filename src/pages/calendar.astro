@@ -1,0 +1,23 @@
+---
+import CalendarPanel from "@components/CalendarPanel.svelte";
+import MainGridLayout from "@layouts/MainGridLayout.astro";
+import { getSortedPostsList } from "@utils/content-utils";
+import { formatDateToYYYYMMDD } from "@utils/date-utils";
+import { getPostUrlBySlug } from "@utils/url-utils";
+
+const sortedPostsList = await getSortedPostsList();
+const posts = sortedPostsList.map((post) => ({
+	date: formatDateToYYYYMMDD(new Date(post.data.published)),
+	title: post.data.title,
+	url: getPostUrlBySlug(post.slug),
+}));
+---
+
+<MainGridLayout title="日历" description="发文日历">
+	<div class="flex w-full rounded-[var(--radius-large)] overflow-hidden relative min-h-32">
+		<div class="card-base z-10 px-6 md:px-9 py-6 relative w-full onload-animation">
+			<h1 class="text-2xl font-bold mb-5 text-black/90 dark:text-white/90">发文日历</h1>
+			<CalendarPanel posts={posts} client:only="svelte" />
+		</div>
+	</div>
+</MainGridLayout>

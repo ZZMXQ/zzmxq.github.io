@@ -1,0 +1,20 @@
+/* 自定义鼠标指针：松开 / 按住两种样式（图片来自图床 jsDelivr） */
+html,
+html * {
+	cursor: url("https://cdn.jsdelivr.net/gh/ZZMXQ/public@main/img/cursor-default.png") 24 24,
+		auto !important;
+}
+
+html.cursor-pressed,
+html.cursor-pressed * {
+	cursor: url("https://cdn.jsdelivr.net/gh/ZZMXQ/public@main/img/cursor-pressed.png") 24 24,
+		auto !important;
+}
+
+/* 文本输入区域保留系统 I 形光标，方便编辑 */
+html input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="button"]):not([type="submit"]):not([type="reset"]):not([type="file"]),
+html textarea,
+html.cursor-pressed input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="button"]):not([type="submit"]):not([type="reset"]):not([type="file"]),
+html.cursor-pressed textarea {
+	cursor: text !important;
+}

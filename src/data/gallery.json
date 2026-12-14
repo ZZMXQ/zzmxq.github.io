@@ -1,0 +1,22 @@
+[
+	{
+		"src": "https://cdn.jsdelivr.net/gh/ZZMXQ/public@main/img/fm.jpg",
+		"title": "封面",
+		"description": "站点封面图"
+	},
+	{
+		"src": "https://cdn.jsdelivr.net/gh/ZZMXQ/public@main/img/tx.png",
+		"title": "头像",
+		"description": "站点头像"
+	},
+	{
+		"src": "https://cdn.jsdelivr.net/gh/ZZMXQ/public@main/img/fangshubiao.png",
+		"title": "指针 · 松开",
+		"description": "鼠标默认指针原图"
+	},
+	{
+		"src": "https://cdn.jsdelivr.net/gh/ZZMXQ/public@main/img/anshubiao.png",
+		"title": "指针 · 按住",
+		"description": "鼠标按住时指针原图"
+	}
+]
