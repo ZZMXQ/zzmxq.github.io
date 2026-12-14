@@ -1,6 +1,6 @@
 # 随风倒
 
-基于 [Astro](https://astro.build/) + [Fuwari](https://github.com/saicaca/fuwari) 主题的个人网站，部署在 GitHub Pages（自定义域名 `blog.zzmzm.top`）。
+基于 [Astro](https://astro.build/) + [Fuwari](https://github.com/saicaca/fuwari) 主题的个人网站，部署在 GitHub Pages（自定义域名 `blog.zzmzzm.top`）。
 
 ## 写一篇文章
 
